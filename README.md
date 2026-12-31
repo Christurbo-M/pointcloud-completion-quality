@@ -2,8 +2,6 @@
 
 > Point Cloud Completion and Reconstruction Quality Assessment for Damaged Industrial Parts
 > 2026 · 点云几何处理与三维重建质量评估 · 应用型研究项目
->
-> 在线仓库：<https://github.com/Christurbo-M/pointcloud-completion-quality>
 
 本项目以「点云缺失率」为唯一自变量，在 6 档缺失率（0%、10%、20%、30%、40%、50%）× 72 个合成工业零件上做配对扰动实验，并用 4 个真实三维件（20 份采样）做外部效度验证。工程包含：
 
@@ -11,7 +9,7 @@
 - **KNN 均值补全基线**（k=8，另有 PCA / 平面投影备选）：`step3_completion.py`；
 - **评价指标**：Chamfer 距离（CD）、32³ 体素 IoU、几何精度（tol=0.05）与分类准确率：`step4_evaluation.py`；
 - **真实件补充验证**：`validate_real_parts.py`，说明见 `REAL_DATA_VALIDATION.md`；
-- **交互式 Notebook**：`pointcloud_completion.ipynb`（报告结果的直接来源，2026-12-17 运行）。
+- **交互式 Notebook**：`pointcloud_completion.ipynb`。
 
 ## 结果速览
 
@@ -61,7 +59,6 @@ pointcloud-completion/
 ├── results_real/                 # 真实件验证结果
 ├── report/
 │   ├── 课程设计报告.pdf
-│   └── 课程设计报告.docx
 └── docs/
     └── 论文清单.md               # 报告参考文献、复现范围与差异说明
 ```
@@ -110,10 +107,9 @@ python validate_real_parts.py
 
 完整报告见 `report/`：
 
-- `report/课程设计报告.pdf`（最终排版，29 页：封面、评分摘要表、目录 + 正文 19 页）
-- `report/课程设计报告.docx`（可编辑版）
+- `report/课程设计报告.pdf`
 
-报告共 11 节，含网络结构框图、训练算法、数据集、实验环境与步骤截图、量化结果与因果分析、真实件补充验证（8.9 节）以及代码清单。
+报告共 11 节，含网络结构框图、训练算法、数据集、实验环境与步骤截图、量化结果与因果分析、真实件补充验证以及代码清单。
 
 ## 复现范围与论文
 
