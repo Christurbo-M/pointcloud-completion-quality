@@ -1,0 +1,7 @@
+numpy>=1.20
+scipy>=1.7
+trimesh>=3.9
+pyvista>=0.37
+scikit-learn>=1.0
+matplotlib>=3.5
+torch>=2.0  # Install CUDA version on GPU machine: conda install pytorch pytorch-cuda=12.1 -c pytorch -c nvidia

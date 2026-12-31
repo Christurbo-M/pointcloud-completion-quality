@@ -1,0 +1,5 @@
+﻿part_id,class_hint,source_type,source_file,vertices,faces,extents,watertight,n_clouds,num_points,note
+bolt,bolt（非原 6 类）,真实 3D 扫描件（Artec 扫描仪导出）,case_lab/assets/3d/micro plastic bolt.obj,594484,1188968,16.1226x9.397x9.6522,True,5,1024,含真实螺纹与内腔；扫描三角面密度不均；水密。案例4 样例库原文件
+simple_part,part（非原 6 类）,真实机械零件网格（案例6 原始件）,code_lab_simple/data/原始/simple.obj,924525,1499854,1.1616x0.3899x0.5223,False,5,1024,单件机械零件；案例6 据此表面采样 20 万点模拟扫描。非水密
+car_body,car_body（非原 6 类）,真实设计模型（ZBrush 车身壳）,case_lab/assets/3d/Car body.OBJ,1056181,2110072,4880.51x1996.89x1284.81,False,5,1024,开放壳体，不水密；自由曲面车身造型。案例4 样例库原文件
+car_glb,car（非原 6 类）,真实设计模型（整车 GLB）,case_lab/assets/3d/car.glb,224432,289363,0.4294x0.3239x1.0017,False,5,1024,约 1 m 长的整车网格，不水密。案例4 样例库原文件
